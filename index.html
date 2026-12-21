@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#24143d">
+  <title>عالم أوتاكو لجين</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark">🏮</span><div><strong>عالم أوتاكو لجين</strong><small>LUJAIN OTAKU WORLD</small></div></div>
+  <button class="menu" id="menuBtn" aria-label="القائمة">☰</button>
+  <nav id="nav">
+    <a href="#home">الرئيسية</a><a href="#catalog">موسوعة الأنمي</a><a href="#manga">مانغا ومانهوا</a><a href="#japan">الثقافة اليابانية</a><a href="#favorites">مفضلتي</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="hero-copy"><span class="eyebrow">مرحباً بك في عالمك المفضل</span>
+      <h1>اكتشفي عوالم<br><em>الأنمي والمانغا</em></h1>
+      <p>موسوعتك العربية للتعرّف على الأعمال والشخصيات والثقافة اليابانية، في مكان واحد.</p>
+      <a class="primary" href="#catalog">ابدئي الاستكشاف <span>←</span></a>
+    </div>
+    <div class="hero-art"><div class="moon"></div><div class="lantern">🏮</div><div class="stars">✦　✧　✦<br>　✧　✦</div></div>
+  </section>
+
+  <section class="stats">
+    <div><b>01</b><span>موسوعة قابلة للتوسّع</span></div><div><b>02</b><span>بحث وتصنيفات</span></div><div><b>03</b><span>قائمة مفضلة</span></div>
+  </section>
+
+  <section class="section" id="catalog">
+    <div class="section-head"><div><span class="eyebrow">اكتشفي عالماً جديداً</span><h2>موسوعة الأنمي</h2></div><span class="count" id="resultCount"></span></div>
+    <div class="tools"><input id="search" type="search" placeholder="ابحثي عن أنمي أو نوع..." aria-label="بحث"><select id="genre"><option value="">كل التصنيفات</option><option>مغامرة</option><option>غموض</option><option>رياضة</option><option>خيال</option><option>دراما</option></select></div>
+    <div class="cards" id="animeGrid"></div>
+  </section>
+
+  <section class="section split" id="manga"><div><span class="eyebrow">اقرئي واكتشفي</span><h2>عالم المانغا والمانهوا</h2><p>مساحة للتعرّف على القصص المصوّرة وأنواعها ومؤلفيها. أضيفي عناوينك المفضلة لاحقاً إلى الموسوعة.</p></div><div class="feature-icon">📚</div></section>
+  <section class="section split japan" id="japan"><div><span class="eyebrow">تعرفي على اليابان</span><h2>الثقافة اليابانية</h2><p>مصطلحات يابانية، عادات، مهرجانات، أزياء، ومعلومات ممتعة عن الثقافة اليابانية.</p></div><div class="feature-icon">🌸</div></section>
+  <section class="section" id="favorites"><div class="section-head"><div><span class="eyebrow">اختياراتك الخاصة</span><h2>مفضلتي</h2></div></div><div class="cards" id="favoriteGrid"></div><p class="empty" id="emptyFav">لم تضيفي أعمالاً إلى المفضلة بعد. اضغطي ☆ على أي بطاقة.</p></section>
+</main>
+<footer><div class="brand"><span class="mark">🏮</span><div><strong>عالم أوتاكو لجين</strong><small>صُنع بحب لعشاق الأنمي</small></div></div><p>نسخة أولية قابلة للتطوير — المحتوى المعروض أمثلة تعريفية.</p></footer>
+<script src="app.js"></script>
+</body></html>

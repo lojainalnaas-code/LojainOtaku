@@ -73,9 +73,18 @@ const anime = [
     desc: "حياة مدرسية تدور حول ألعاب المنافسة والمخاطرة."
   }
 ];
+let savedFavs = [];
 
-const favs = new Set(
-  JSON.parse(localStorage.getItem("lojain-favs") || "[]")
+try {
+  savedFavs = JSON.parse(
+    localStorage.getItem("lojain-favs") || "[]"
+  );
+  if (!Array.isArray(savedFavs)) savedFavs = [];
+} catch (error) {
+  savedFavs = [];
+}
+
+const favs = new Set(savedFavs);
 );
 
 const grid = document.getElementById("animeGrid");
